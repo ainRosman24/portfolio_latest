@@ -1,5 +1,5 @@
 <script setup>
-import { person, experience, projects, skills } from './data.js'
+import { person, experience, projects, skills, education, certifications } from './data.js'
 </script>
 
 <template>
@@ -9,6 +9,7 @@ import { person, experience, projects, skills } from './data.js'
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -67,6 +68,24 @@ import { person, experience, projects, skills } from './data.js'
           <h3>{{ s.group }}</h3>
           <ul class="chips">
             <li v-for="item in s.items" :key="item">{{ item }}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education and certifications</h2>
+      <div class="skill-groups">
+        <div class="skill-card">
+          <h3>Education</h3>
+          <ul class="pts">
+            <li v-for="e in education" :key="e.title"><strong>{{ e.title }}</strong><br />{{ e.place }}, {{ e.when }}</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Certifications and training</h3>
+          <ul class="pts">
+            <li v-for="c in certifications" :key="c.title">{{ c.title }} – {{ c.issuer }}, {{ c.when }}</li>
           </ul>
         </div>
       </div>

@@ -4,7 +4,7 @@ export const person = {
   title: 'PHP Developer',
   intro:
     'I have spent over ten years building MVC web applications, REST APIs and MySQL-driven systems in PHP, across enterprise, e-commerce and fintech.',
-  recent: 'Most recently: led the PHP 7.2 to 8.0 migration of 8 legacy applications at Experian Malaysia.',
+  recent: 'Most recently: led the PHP 7.2 to 8.2 migration of 10 legacy applications at Experian Malaysia.',
   email: 'shainrosman@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sharul-ain-rosman/',
   github: 'https://github.com/ainRosman24',
@@ -13,27 +13,28 @@ export const person = {
 
 export const experience = [
   {
-    title: 'Career break and self-employed',
-    company: 'Independent',
-    when: 'Mar 2025 – now',
-    points: [
-      'Ran an online store on Shopee and Etsy: product listings, orders, customer enquiries and product videos for affiliate marketing.',
-      'Upskilled in Vue.js, Firebase and Python through portfolio projects.',
-    ],
-  },
-  {
     title: 'Product Engineer',
     company: 'Experian Information Services (Malaysia) Sdn. Bhd.',
     when: 'Sep 2018 – Mar 2025',
+    open: true,
     points: [
       'Developed, enhanced and maintained enterprise applications (CrediTrack, MyCreditInfo, CreditInfo, SpeKar and CRDB) using CodeIgniter, PHP and MySQL.',
-      'Led the PHP 7.2 to 8.0 migration of 8 legacy applications, coordinating 3 teams (12 developers).',
+      'Led the PHP 7.2 to 8.2 migration of 10 legacy applications, coordinating 3 teams (12 developers).',
       'Planned timelines, allocated tasks, coordinated user acceptance testing, and prepared hourly deployment schedules and rollback plans.',
       'Integrated a biometric API and hardware for MyCreditInfo registration and onboarding.',
       'Integrated SSM APIs to automate company information retrieval and reduce manual data entry.',
       'Maintained the CreditInfo CMS (WordPress and CodeIgniter) and wrote scripts for data extraction and reporting.',
       'Investigated and resolved production issues involving login, data access and reporting.',
       'Volunteered as the IT team’s internal auditor for ISO 27001 and audited the operation and HR teams.',
+    ],
+  },
+  {
+    title: 'Career break and self-employed',
+    company: 'Independent',
+    when: 'Mar 2025 – now',
+    points: [
+      'Ran an online store on Shopee and Etsy: product listings, orders, customer enquiries and product videos for affiliate marketing.',
+      'Upskilled in Vue.js, Firebase and Python through portfolio projects.',
     ],
   },
   {
@@ -53,7 +54,7 @@ export const experience = [
     points: [
       'Built responsive, cross-browser websites for more than 10 brands with PHP, HTML, CSS, JavaScript and Bootstrap.',
       'Developed the Xenopay and Mbooster e-commerce and fintech platforms using Yii2, PHP, REST APIs and MySQL.',
-      'Wrote backend modules for automated invoicing, reporting, charts and order history, and integrated the iPay88 payment gateway.',
+      'Wrote backend modules for automated invoicing, reporting, charts and order history, and supported the iPay88 payment gateway.',
       'Built hybrid mobile WebView interfaces for Android and iOS apps, and a web scraper for currency exchange rates.',
     ],
   },
@@ -67,10 +68,10 @@ export const experience = [
 
 export const projects = [
   {
-    title: 'PHP 7.2 to 8.0 migration',
+    title: 'PHP 7.2 to 8.2 migration',
     role: 'Project lead',
     stack: 'PHP, CodeIgniter',
-    summary: 'Migrated 8 legacy applications to improve performance and maintainability.',
+    summary: 'Migrated 10 legacy applications to improve performance and maintainability.',
     points: [
       'Three teams and 12 developers, with tasks assigned by application ownership. I also handled 3 applications myself.',
       'Rolled out from the smallest application to the biggest, and tested each in UAT first.',
@@ -107,7 +108,7 @@ export const projects = [
     summary: 'E-commerce and fintech platforms built at Globaltium.',
     points: [
       'Automated invoicing, reporting, charts and order history.',
-      'Integrated the iPay88 payment gateway for online transactions.',
+      'Supported the iPay88 payment gateway for online transactions.',
     ],
   },
   {
@@ -135,6 +136,23 @@ export const skills = [
   { group: 'Backend', items: ['PHP', 'MVC and OOP', 'Laravel', 'CodeIgniter', 'Yii2', 'WordPress', 'REST APIs', 'MySQL', 'Oracle'] },
   { group: 'Front-end', items: ['HTML5', 'CSS3', 'Bootstrap', 'Tailwind CSS', 'JavaScript', 'AJAX', 'Vue.js'] },
   { group: 'Practice', items: ['Troubleshooting', 'Incident management', 'Root cause analysis', 'Deployment coordination', 'Agile'] },
-  { group: 'Tools', items: ['Git and GitHub', 'Jira', 'ServiceNow', 'Firebase', 'Photoshop', 'Illustrator', 'Canva'] },
-  { group: 'Learning', items: ['Python'] },
+  { group: 'Tools', items: ['Git and GitHub', 'GitHub Copilot', 'Jira', 'ServiceNow', 'Firebase', 'Excel', 'Photoshop', 'Illustrator', 'Canva'] },
+  { group: 'Learning', items: ['Python', 'Power BI (beginner)'] },
+]
+
+export const education = [
+  { title: 'Bachelor in Computer Sciences (Hons)', place: 'UiTM Shah Alam, Selangor', when: '2010 – 2013' },
+  { title: 'Diploma in Computer Sciences', place: 'UiTM Seri Iskandar, Perak', when: '2007 – 2010' },
+]
+
+export const certifications = [
+  { title: 'Programming for Everybody (Getting Started with Python)', issuer: 'University of Michigan', when: 'Nov 2026' },
+  { title: 'AI Fundamentals', issuer: 'Google', when: 'Nov 2026' },
+  { title: 'Understanding Digital Transformation', issuer: 'Mydigital Corporation', when: 'Nov 2026' },
+  { title: 'Power BI for Report Generation (Beginner)', issuer: 'Kswamy Global Academy', when: 'Nov 2026' },
+  { title: 'Data to Decisions: Pivot Table Crash Course', issuer: 'Ade M Enterprise', when: 'Oct 2026' },
+  { title: 'Practical Data Visualization in Microsoft Excel', issuer: 'Whyexcel Plt', when: '2026' },
+  { title: 'Advanced Excel', issuer: 'Experian in-house training', when: '2024' },
+  { title: 'ISO/IEC 27001:2013 ISMS Internal Audit Training', issuer: 'Hallbar', when: '2019' },
+  { title: 'Net Web Developer', issuer: 'Microsoft', when: '2010' },
 ]
