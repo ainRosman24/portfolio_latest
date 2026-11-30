@@ -13,10 +13,18 @@ export const person = {
 
 export const experience = [
   {
+    title: 'Career break and self-employed',
+    company: 'Independent',
+    when: 'Mar 2025 – now',
+    points: [
+      'Ran an online store on Shopee and Etsy: product listings, orders, customer enquiries and product videos for affiliate marketing.',
+      'Upskilled in Vue.js, Firebase and Python through portfolio projects.',
+    ],
+  },
+  {
     title: 'Product Engineer',
     company: 'Experian Information Services (Malaysia) Sdn. Bhd.',
     when: 'Sep 2018 – Mar 2025',
-    open: true,
     points: [
       'Developed, enhanced and maintained enterprise applications (CrediTrack, MyCreditInfo, CreditInfo, SpeKar and CRDB) using CodeIgniter, PHP and MySQL.',
       'Led the PHP 7.2 to 8.2 migration of 10 legacy applications, coordinating 3 teams (12 developers).',
@@ -26,15 +34,6 @@ export const experience = [
       'Maintained the CreditInfo CMS (WordPress and CodeIgniter) and wrote scripts for data extraction and reporting.',
       'Investigated and resolved production issues involving login, data access and reporting.',
       'Volunteered as the IT team’s internal auditor for ISO 27001 and audited the operation and HR teams.',
-    ],
-  },
-  {
-    title: 'Career break and self-employed',
-    company: 'Independent',
-    when: 'Mar 2025 – now',
-    points: [
-      'Ran an online store on Shopee and Etsy: product listings, orders, customer enquiries and product videos for affiliate marketing.',
-      'Upskilled in Vue.js, Firebase and Python through portfolio projects.',
     ],
   },
   {
